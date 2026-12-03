@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#17201e">
+  <title>Qhuya Marca Grand Prix</title>
+  <link rel="stylesheet" href="./styles/interface.css">
+</head>
+<body>
+  <main id="game-shell" aria-label="Qhuya Marca Grand Prix">
+    <canvas id="race-canvas" width="1280" height="720"></canvas>
+    <div id="race-hud" class="hidden" aria-label="race instruments"></div>
+    <div id="screen-layer" aria-live="polite"></div>
+    <div id="toast-layer" aria-live="polite"></div>
+  </main>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>

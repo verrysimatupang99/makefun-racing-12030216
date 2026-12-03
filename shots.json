@@ -1,0 +1,6 @@
+[
+  { "name": "01-finish-line.jpg", "query": "?shot=finish" },
+  { "name": "02-career-map.jpg", "query": "?shot=career" },
+  { "name": "03-machine-workshop.jpg", "query": "?shot=garage" },
+  { "name": "04-sortie-results.jpg", "query": "?shot=results" }
+]
